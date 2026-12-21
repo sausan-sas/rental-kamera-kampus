@@ -8,7 +8,7 @@ ES6, Modular JavaScript & Konsumsi Data Eksternal (Sub-CPMK 06.1.2).
 Modul ES6 tidak berjalan lewat `file://`. Jalankan server lokal dari folder proyek:
 
 ```
-python3 -m http.server 8013
+python -m http.server 8013 Atau buka dengan ekstensi Live Server di VS Code
 ```
 Lalu buka http://localhost:8013
 

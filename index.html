@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rental Kamera Kampus — Praktikum Minggu 13</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <p class="brand">Rental Kamera Kampus</p>
+  </header>
+
+  <main>
+    <section class="panel" aria-labelledby="judul-galeri">
+      <h1 id="judul-galeri">Galeri Alat Dokumentasi</h1>
+
+      <div class="toolbar">
+        <button type="button" id="btn-muat">Muat ulang</button>
+        <button type="button" id="btn-kosong">Uji data kosong</button>
+        <button type="button" id="btn-error">Uji error 404</button>
+      </div>
+
+      <p id="status-galeri" class="status" role="status" aria-live="polite" aria-busy="false">Menunggu data…</p>
+      <button type="button" id="btn-coba-lagi" class="btn-ulang" hidden>Coba lagi</button>
+
+      <div id="grid-produk" class="grid"></div>
+
+      <p id="nama-terpilih" class="pilihan" role="status" aria-live="polite">Klik foto alat untuk melihat namanya di sini.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="judul-kontak">
+      <h2 id="judul-kontak">Form Kontak</h2>
+      <form id="form-kontak" novalidate>
+        <div class="field">
+          <label for="nama">Nama lengkap</label>
+          <input type="text" id="nama" name="nama" autocomplete="name" placeholder="Minimal 3 karakter">
+        </div>
+        <div class="field">
+          <label for="kategori">Kategori pesan</label>
+          <select id="kategori" name="kategori">
+            <option value="">— Pilih kategori —</option>
+            <option value="umum">Umum</option>
+            <option value="sewa alat">Sewa alat</option>
+            <option value="kerja sama">Kerja sama</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="pesan">Pesan</label>
+          <textarea id="pesan" name="pesan" rows="4" placeholder="Minimal 10 karakter"></textarea>
+        </div>
+        <label class="check">
+          <input type="checkbox" id="setuju" name="setuju">
+          Saya menyetujui data ini digunakan untuk keperluan demonstrasi praktikum.
+        </label>
+        <button type="submit">Kirim pesan</button>
+        <p id="status-form" class="status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="panel" aria-labelledby="judul-newsletter">
+      <h2 id="judul-newsletter">Info Promo</h2>
+      <label class="check">
+        <input type="checkbox" id="langganan">
+        Saya ingin menerima info promo dan jadwal sewa alat
+      </label>
+      <p id="status-newsletter" class="status" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Pemrograman Web I (INF2511) · Sub-CPMK06.1.2 · Tahun Akademik 2026</p>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/form.js"></script>
+  <script type="module" src="js/newsletter.js"></script>
+</body>
+</html>

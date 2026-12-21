@@ -1,0 +1,8 @@
+[
+  { "id": 1, "nama": "Kamera Mirrorless 24 MP", "kategori": "kamera", "harga": 150000, "gambar": "img/kamera.svg" },
+  { "id": 2, "nama": "Lensa Fix 50 mm f/1.8", "kategori": "lensa", "harga": 50000, "gambar": "img/lensa.svg" },
+  { "id": 3, "nama": "Tripod Aluminium 160 cm", "kategori": "penyangga", "harga": 25000, "gambar": "img/tripod.svg" },
+  { "id": 4, "nama": "Lampu LED Video Panel", "kategori": "pencahayaan", "harga": 40000, "gambar": "img/lampu.svg" },
+  { "id": 5, "nama": "Gimbal Smartphone 3 Axis", "kategori": "stabilizer", "harga": 60000, "gambar": "img/gimbal.svg" },
+  { "id": 6, "nama": "Mikrofon Clip-on Nirkabel", "kategori": "audio", "harga": 20000, "gambar": "img/mikrofon.svg" }
+]

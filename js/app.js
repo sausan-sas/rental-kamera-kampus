@@ -1,15 +1,34 @@
-// js/app.js — titik masuk (entry point) aplikasi
-import { muatGaleri, muatUlang } from "./galeri.js";
+import { ambilJSON } from "./api.js";
+import { aturStatus, kartuProduk, rupiah } from "./ui.js";
 
-const tombolMuat = document.querySelector("#btn-muat");
-const tombolKosong = document.querySelector("#btn-kosong");
-const tombolError = document.querySelector("#btn-error");
-const tombolCoba = document.querySelector("#btn-coba-lagi");
+const $ = (s) => document.querySelector(s);
+const status = $("#status"), detail = $("#detail"), grid = $("#grid");
+const template = $("#tpl-kartu"), statik = $("#daftar-statik");
 
-tombolMuat.addEventListener("click", () => muatGaleri());
-tombolKosong.addEventListener("click", () => muatGaleri("data/produk-kosong.json"));
-tombolError.addEventListener("click", () => muatGaleri("data/tidak-ada.json"));
-tombolCoba.addEventListener("click", () => muatUlang());
+function tampilkanDetail(p) {
+  detail.textContent = `${p.nama}: ${rupiah(p.harga)} per hari`;
+  detail.dataset.state = "pilih";
+}
 
-// Muat data saat halaman pertama kali dibuka
+async function muatGaleri(url = "data/produk.json") {
+  aturStatus(status, "Memuat alat…", "loading");
+  grid.replaceChildren();
+  try {
+    const data = await ambilJSON(url);
+    statik.classList.toggle("d-none", data.length > 0);
+    if (data.length === 0) {
+      aturStatus(status, "Belum ada alat untuk ditampilkan.", "empty");
+      return;
+    }
+    grid.replaceChildren(...data.map((p) => kartuProduk(p, template, tampilkanDetail)));
+    aturStatus(status, `${data.length} alat berhasil dimuat.`, "success");
+  } catch (galat) {
+    statik.classList.remove("d-none");
+    aturStatus(status, `Gagal memuat data: ${galat.message}. Klik Muat ulang.`, "error");
+  }
+}
+
+$("#btn-muat").addEventListener("click", () => muatGaleri());
+$("#btn-kosong").addEventListener("click", () => muatGaleri("data/produk-kosong.json"));
+$("#btn-error").addEventListener("click", () => muatGaleri("data/tidak-ada.json"));
 muatGaleri();

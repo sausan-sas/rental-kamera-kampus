@@ -52,14 +52,4 @@ Urutan dependensi: `index.html → app.js → galeri.js → api.js & utils.js` (
 
 Interaksi: klik foto (atau Enter/Spasi saat difokus) menampilkan nama alat di bawah galeri tanpa `alert()`; hover kartu memakai `classList` (`mouseenter`/`mouseleave`).
 
-## Lembar observasi (isi apa adanya setelah menguji)
-| No | Langkah / state | Input atau aksi | Output aktual | Sesuai? | Catatan |
-|---|---|---|---|---|---|
-| 1 | 1.6 Refaktor | Kirim form kosong | | | |
-| 2 | 1.6 Refaktor | Kirim form valid | | | |
-| 3 | 1.6 Refaktor | Centang info promo | | | |
-| 4 | 2.5 success | Klik Muat ulang | | | |
-| 5 | 2.5 empty | Klik Uji data kosong | | | |
-| 6 | 2.5 error | Klik Uji error 404 | | | |
-| 7 | 2.6 a11y | Tab + Enter pada tombol/foto | | | |
-| 8 | Console | Seluruh pengujian | | | |
+

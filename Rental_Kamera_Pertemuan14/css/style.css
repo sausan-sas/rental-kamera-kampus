@@ -1,0 +1,4 @@
+.site-header { background: #17324d; color: #fff; }
+.produk { border-top: 4px solid #0f766e; }
+#detail[data-state="pilih"] { color: #0f766e; font-weight: 600; }
+:focus-visible { outline: 3px solid #b45309; outline-offset: 2px; }

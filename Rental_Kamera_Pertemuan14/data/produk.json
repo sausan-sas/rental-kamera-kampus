@@ -1,0 +1,38 @@
+[
+ {
+  "id": 1,
+  "nama": "Canon EOS 200D",
+  "harga": 100000,
+  "kategori": "DSLR"
+ },
+ {
+  "id": 2,
+  "nama": "Sony A6400",
+  "harga": 150000,
+  "kategori": "Mirrorless"
+ },
+ {
+  "id": 3,
+  "nama": "GoPro Hero 11",
+  "harga": 90000,
+  "kategori": "Action"
+ },
+ {
+  "id": 4,
+  "nama": "Lensa 50mm f/1.8",
+  "harga": 40000,
+  "kategori": "Lensa"
+ },
+ {
+  "id": 5,
+  "nama": "Tripod Takara",
+  "harga": 25000,
+  "kategori": "Aksesori"
+ },
+ {
+  "id": 6,
+  "nama": "Lighting LED Godox",
+  "harga": 50000,
+  "kategori": "Aksesori"
+ }
+]
